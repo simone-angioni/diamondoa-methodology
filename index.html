@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diamond Journal Review</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1><a href="#/">Diamond Journal Review</a></h1>
+  <span class="muted" id="progress"></span>
+  <span class="spacer"></span>
+  <span class="muted">Reviewer: <b id="reviewer-name"></b></span>
+  <button class="btn" id="switch-reviewer">Switch reviewer</button>
+  <button class="btn" id="import-review" title="Load a review file exported from this app (or the old review_app/reviews.json)">Import review</button>
+  <button class="btn" id="export-review" title="Download your review, to back it up, move it to another browser or upload it to the repository">Export my review</button>
+  <button class="btn" id="export" title="Download the classifications with your reviewed values merged in">Export reviewed JSON</button>
+  <input type="file" id="import-file" accept=".json,application/json" hidden>
+</header>
+<main id="app"><div class="empty">Loading…</div></main>
+
+<dialog id="reviewer-dialog">
+  <form method="dialog">
+    <h3>Who is reviewing?</h3>
+    <p class="hint">Your name is saved with your reviews and in the files you export. Each reviewer's reviews are kept separately.</p>
+    <input id="reviewer-input" list="reviewer-names" placeholder="Your name" autocomplete="off" required>
+    <datalist id="reviewer-names"></datalist>
+    <div class="dialog-buttons">
+      <button type="button" class="btn" id="reviewer-cancel">Cancel</button>
+      <button class="btn primary" value="ok">Continue</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
