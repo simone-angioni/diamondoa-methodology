@@ -29,13 +29,13 @@ export function hasFeedback(j) {
   return !!r && !!(r.diamond_feedback || Object.values(r.criteria || {}).some(x => x.feedback));
 }
 
-// Verdicts consistent with the criteria. A mix of To-check and Not-accessible (no
+// Verdicts consistent with the criteria. A mix of Ambiguous and Not-accessible (no
 // Not-compliant) can go either way: the classifier uses both.
 export function expectedVerdicts(results) {
   if (results.includes("Not-compliant")) return ["Not-compliant"];
-  const na = results.includes("Not-accessible"), tc = results.includes("To-check");
-  if (na && tc) return ["To-check", "Not-accessible"];
+  const na = results.includes("Not-accessible"), tc = results.includes("Ambiguous");
+  if (na && tc) return ["Ambiguous", "Not-accessible"];
   if (na) return ["Not-accessible"];
-  if (tc) return ["To-check"];
+  if (tc) return ["Ambiguous"];
   return ["Compliant"];
 }

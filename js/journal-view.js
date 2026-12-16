@@ -115,6 +115,7 @@ function renderCrits() {
         <span class="seg-label">Your value</span> ${seg(d.result, CRIT_LABEL, `data-key="${esc(c)}"`)}</h3>
       <div class="reason">${esc(o.Reason || "No reason given.")}</div>
       <div class="basis">${pill(bCls, esc(bLabel))} <span>${esc(bDesc)}</span></div>
+      ${evidenceHTML(o.evidence)}
       <div class="evidence">Evidence page: ${linkify(o.URL)}</div>
       <details class="pages" open>
         <summary>Pages checked (${pages.length})</summary>
@@ -128,6 +129,23 @@ function renderCrits() {
     draft.criteria[s.dataset.key].result = b.dataset.v; markDirty(); renderCrits(); renderVerdict();
   }));
   el.querySelectorAll("textarea").forEach(t => t.oninput = () => { draft.criteria[t.dataset.fb].feedback = t.value; markDirty(); });
+}
+
+// Statements quoted from the site: quote, optional English translation and note, source page.
+function evidenceHTML(list) {
+  if (!Array.isArray(list) || !list.length) return "";
+  return `<details class="quotes" open>
+    <summary>Quoted evidence (${list.length})</summary>
+    <ul>${list.map(e => {
+      const url = e.url || e.URL;
+      return `<li>
+        <blockquote>${esc(e.quote)}</blockquote>
+        ${e.translation ? `<div class="translation"><b>Translation:</b> ${esc(e.translation)}</div>` : ""}
+        ${e.note ? `<div class="qnote"><b>Note:</b> ${esc(e.note)}</div>` : ""}
+        ${url ? `<div class="source">Source: ${linkify(url)}</div>` : ""}
+      </li>`;
+    }).join("")}</ul>
+  </details>`;
 }
 
 function renderVerdict() {

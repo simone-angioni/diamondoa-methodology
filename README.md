@@ -80,7 +80,7 @@ To collect reviews in the repository, upload the exported files to `reviews/`
         "No fees": { "classifier": "Compliant", "result": "Not-compliant", "feedback": "APC found on the submissions page" },
         "…": "one entry for each of the 6 criteria"
       },
-      "diamond_classifier": "To-check",
+      "diamond_classifier": "Ambiguous",
       "diamond": null,
       "diamond_feedback": ""
     }

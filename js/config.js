@@ -10,22 +10,25 @@ export const CRITERIA = [
 ];
 
 // Result states used for each criterion and for the overall Diamond verdict.
-export const STATES = ["Compliant", "To-check", "Not-compliant", "Not-accessible"];
+export const STATES = ["Compliant", "Ambiguous", "Not-compliant", "Not-accessible"];
+
+// Older data files and saved reviews call "Ambiguous" "To-check".
+export const LEGACY_STATES = { "To-check": "Ambiguous" };
 
 // CSS class suffix for each state (y = yes, w = warning, n = no, g = grey).
-export const STATE_CLS = { "Compliant": "y", "To-check": "w", "Not-compliant": "n", "Not-accessible": "g" };
+export const STATE_CLS = { "Compliant": "y", "Ambiguous": "w", "Not-compliant": "n", "Not-accessible": "g" };
 
 export const CRIT_LABEL = {
-  "Compliant": "Compliant", "To-check": "To check", "Not-compliant": "Not compliant", "Not-accessible": "Not accessible",
+  "Compliant": "Compliant", "Ambiguous": "Ambiguous", "Not-compliant": "Not compliant", "Not-accessible": "Not accessible",
 };
 
 export const VERDICT_LABEL = {
-  "Compliant": "Diamond", "To-check": "To check", "Not-compliant": "Not Diamond", "Not-accessible": "Not accessible",
+  "Compliant": "Diamond", "Ambiguous": "Ambiguous", "Not-compliant": "Not Diamond", "Not-accessible": "Not accessible",
 };
 
 // evidence_basis -> [label, CSS class, description]
 export const EVIDENCE = {
-  explicit: ["Explicit evidence", "y", "The site states it explicitly; the reason quotes or cites the statement."],
+  explicit: ["Explicit evidence", "y", "The site states it explicitly; the statements are quoted below."],
   absent_after_full_check: ["Not explicit: absent after full check", "w", "Every relevant page was checked and no statement was found."],
   not_extracted: ["Not explicit: not extracted", "g", "The pages could not be read, so no evidence was extracted."],
 };

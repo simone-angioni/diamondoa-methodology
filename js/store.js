@@ -1,7 +1,7 @@
 // Data layer: loads the classification files and keeps each reviewer's edits in
 // localStorage, separately per reviewer. The classification files are never modified.
 
-import { DATA_DIR, MANIFEST, STORAGE_KEY, REVIEWER_KEY, LEGACY_STORAGE_KEY, EXPORT_FORMAT, EXPORT_VERSION, CRITERIA } from "./config.js";
+import { DATA_DIR, MANIFEST, STORAGE_KEY, REVIEWER_KEY, LEGACY_STORAGE_KEY, EXPORT_FORMAT, EXPORT_VERSION, CRITERIA, LEGACY_STATES } from "./config.js";
 import { localTimestamp } from "./utils.js";
 
 export let journals = [];
@@ -23,12 +23,30 @@ export async function loadJournals() {
   const batches = await Promise.all(dataFiles.map(name => fetchJSON(DATA_DIR + name)));
   journals = batches.flatMap((data, f) => {
     const stem = dataFiles[f].replace(/\.json$/i, "");
-    return data.map((j, i) => ({ ...j, _id: `${stem}__${i}`, _file: dataFiles[f] }));
+    return data.map((j, i) => normalizeJournal({ ...j, _id: `${stem}__${i}`, _file: dataFiles[f] }));
   });
   journals.forEach((j, i) => { j._idx = i; });
   byReviewer = readStorage(STORAGE_KEY) || {};
+  Object.values(byReviewer).forEach(rs => Object.values(rs).forEach(normalizeReview));
   const last = localStorage.getItem(REVIEWER_KEY);
   if (last && byReviewer[last]) setReviewer(last);
+}
+
+// ---------- Old state names ----------
+
+const normState = v => LEGACY_STATES[v] ?? v;
+
+function normalizeJournal(j) {
+  j.Diamond = normState(j.Diamond);
+  Object.values(j.Criterias || {}).forEach(c => { c.result = normState(c.result); });
+  return j;
+}
+
+function normalizeReview(r) {
+  if (!r || typeof r !== "object") return r;
+  if (typeof r.diamond === "string") r.diamond = normState(r.diamond);
+  Object.values(r.criteria || {}).forEach(c => { if (c?.result) c.result = normState(c.result); });
+  return r;
 }
 
 async function fetchJSON(url) {
@@ -62,6 +80,7 @@ export function setReviewer(name) {
     // Reviews saved by the earlier single-reviewer version go to the first reviewer.
     const legacy = readStorage(LEGACY_STORAGE_KEY);
     if (legacy && Object.keys(legacy).length) {
+      Object.values(legacy).forEach(normalizeReview);
       byReviewer[name] = legacy;
       localStorage.removeItem(LEGACY_STORAGE_KEY);
     }
@@ -146,7 +165,7 @@ export function importEntries(entries) {
     const mine = reviews[id];
     if (mine && (mine.updated_at || "") >= (e.updated_at || "")) { s.kept++; continue; }
     s[mine ? "updated" : "added"]++;
-    reviews[id] = {
+    reviews[id] = normalizeReview({
       journame: j.journame,
       reviewed: !!e.reviewed,
       criteria: Object.fromEntries(CRITERIA.map(c => [c, {
@@ -156,7 +175,7 @@ export function importEntries(entries) {
       diamond: typeof e.diamond === "string" ? e.diamond : null,
       diamond_feedback: e.diamond_feedback ?? "",
       updated_at: e.updated_at ?? localTimestamp(),
-    };
+    });
   }
   persist();
   lastImported = new Set(s.ids);

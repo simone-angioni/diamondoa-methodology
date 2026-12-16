@@ -73,6 +73,15 @@ td.issn { white-space: nowrap; font-variant-numeric: tabular-nums; font-size: 14
 .reason { margin: 10px 0 6px; }
 .basis { font-size: 13.5px; color: var(--muted); margin: 8px 0 4px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
 .evidence { font-size: 13.5px; word-break: break-all; }
+details.quotes { font-size: 13.5px; margin: 6px 0 4px; }
+details.quotes summary { cursor: pointer; color: var(--muted); }
+details.quotes ul { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 8px; }
+details.quotes li { border-left: 3px solid var(--border); padding: 2px 0 2px 10px; }
+details.quotes blockquote { margin: 0; font-style: italic; }
+details.quotes blockquote::before { content: "“"; }
+details.quotes blockquote::after { content: "”"; }
+details.quotes .translation, details.quotes .qnote { margin-top: 2px; }
+details.quotes .source { color: var(--muted); word-break: break-all; margin-top: 2px; }
 details.pages { font-size: 13.5px; margin-top: 4px; }
 details.pages summary { cursor: pointer; color: var(--muted); }
 details.pages ol { margin: 4px 0 0; padding-left: 22px; word-break: break-all; }
