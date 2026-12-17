@@ -1,7 +1,7 @@
 // Data layer: loads the classification files and keeps each reviewer's edits in
 // localStorage, separately per reviewer. The classification files are never modified.
 
-import { DATA_DIR, MANIFEST, STORAGE_KEY, REVIEWER_KEY, LEGACY_STORAGE_KEY, EXPORT_FORMAT, EXPORT_VERSION, CRITERIA, LEGACY_STATES } from "./config.js";
+import { DATA_DIR, MANIFEST, STORAGE_KEY, REVIEWER_KEY, LEGACY_STORAGE_KEY, EXPORT_FORMAT, EXPORT_VERSION, CRITERIA, LEGACY_STATES, REVIEWS_DIR, REVIEWS_MANIFEST } from "./config.js";
 import { localTimestamp } from "./utils.js";
 
 export let journals = [];
@@ -9,6 +9,12 @@ export let dataFiles = [];
 export let reviewer = null;  // name of the current reviewer
 export let reviews = {};     // the current reviewer's reviews: journal id -> review
 export let lastImported = new Set();  // ids of the journals in the last imported file (this session)
+
+// Reviews uploaded to reviews/ by every reviewer (read-only):
+//   sharedReviews  lowercased name -> { name, files: [file names], reviews: { journal id -> review } }
+//   sharedStatus   { files: number of files read, errors: ["file: message"] }
+export let sharedReviews = {};
+export let sharedStatus = { files: 0, errors: [] };
 
 // All reviewers kept in this browser: name -> { journal id -> review }.
 let byReviewer = {};
@@ -30,6 +36,66 @@ export async function loadJournals() {
   Object.values(byReviewer).forEach(rs => Object.values(rs).forEach(normalizeReview));
   const last = localStorage.getItem(REVIEWER_KEY);
   if (last && byReviewer[last]) setReviewer(last);
+  await loadSharedReviews();
+}
+
+// Reads every reviewer file listed in reviews/manifest.json. A missing manifest
+// or an unreadable file is reported in sharedStatus, never fatal. A reviewer with
+// several files (e.g. exports of different days) gets, for each journal, the most
+// recently saved review. Reviews of journals not in the data, or whose journal
+// name no longer matches, are left out.
+async function loadSharedReviews() {
+  sharedReviews = {};
+  sharedStatus = { files: 0, errors: [] };
+  let files;
+  try {
+    files = (await fetchJSON(REVIEWS_MANIFEST, { cache: "no-cache" })).files || [];
+  } catch (e) {
+    sharedStatus.errors.push(`manifest: ${e.message}`);
+    return;
+  }
+  const byId = Object.fromEntries(journals.map(j => [j._id, j]));
+  const results = await Promise.allSettled(files.map(f => fetchJSON(REVIEWS_DIR + f, { cache: "no-cache" })));
+  results.forEach((res, i) => {
+    const file = files[i];
+    try {
+      if (res.status === "rejected") throw res.reason;
+      const { reviewer: name, entries } = parseReviewFile(res.value);
+      if (!name) throw new Error("no reviewer name");
+      const key = name.toLowerCase();
+      const who = sharedReviews[key] ||= { name, files: [], reviews: {} };
+      who.files.push(file);
+      for (const [id, e] of Object.entries(entries)) {
+        const j = byId[id];
+        if (!j || (e.journame && e.journame !== j.journame)) continue;
+        const prev = who.reviews[id];
+        if (prev && (prev.updated_at || "") >= (e.updated_at || "")) continue;
+        who.reviews[id] = normalizeReview({
+          reviewed: !!e.reviewed,
+          criteria: Object.fromEntries(CRITERIA.map(c => [c, {
+            result: e.criteria?.[c]?.result ?? null,
+            feedback: e.criteria?.[c]?.feedback ?? "",
+          }])),
+          diamond: typeof e.diamond === "string" ? e.diamond : null,
+          diamond_feedback: e.diamond_feedback ?? "",
+          updated_at: e.updated_at ?? null,
+        });
+      }
+      sharedStatus.files++;
+    } catch (e) {
+      sharedStatus.errors.push(`${file}: ${e.message}`);
+    }
+  });
+}
+
+// Other reviewers' uploaded reviews of one journal (not the current reviewer's
+// own upload: their browser copy is the one they edit), sorted by name.
+export function sharedFor(id) {
+  const me = (reviewer || "").toLowerCase();
+  return Object.entries(sharedReviews)
+    .filter(([key, who]) => key !== me && who.reviews[id])
+    .map(([, who]) => ({ name: who.name, review: who.reviews[id] }))
+    .sort((a, b) => a.name.localeCompare(b.name));
 }
 
 // ---------- Old state names ----------
@@ -49,8 +115,8 @@ function normalizeReview(r) {
   return r;
 }
 
-async function fetchJSON(url) {
-  const res = await fetch(url);
+async function fetchJSON(url, options) {
+  const res = await fetch(url, options);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.json();
 }

@@ -86,6 +86,12 @@ details.pages { font-size: 13.5px; margin-top: 4px; }
 details.pages summary { cursor: pointer; color: var(--muted); }
 details.pages ol { margin: 4px 0 0; padding-left: 22px; word-break: break-all; }
 details.pages li.main a { font-weight: 600; }
+.others { margin-top: 10px; background: #f8f9fb; border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px 8px; font-size: 14px; }
+.others .label { margin-top: 2px; }
+.others ul { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.others li { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.others .ofb { flex-basis: 100%; padding-left: 10px; border-left: 3px solid var(--border); white-space: pre-wrap; }
+.differs-tag { font-size: 12.5px; color: var(--warn); font-weight: 600; }
 .seg { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex-wrap: wrap; }
 .seg button { border: 0; background: var(--card); padding: 5px 11px; font: inherit; font-size: 13px; cursor: pointer; color: var(--muted); }
 .seg button + button { border-left: 1px solid var(--border); }
@@ -111,7 +117,9 @@ textarea:focus, input:focus, select:focus { outline: 2px solid #c7d4f7; border-c
 .empty { padding: 30px; text-align: center; color: var(--muted); }
 kbd { font-size: 12px; border: 1px solid var(--border); border-radius: 4px; padding: 0 4px; }
 
-header.top .btn { padding: 6px 11px; font-size: 14px; }
+header.top .btn { padding: 6px 11px; font-size: 14px; white-space: nowrap; }
+header.top { flex-wrap: wrap; row-gap: 8px; }
+#shared-info { white-space: nowrap; }
 dialog { border: 1px solid var(--border); border-radius: 12px; padding: 20px 22px; width: min(420px, 90vw); }
 dialog::backdrop { background: #1d233055; }
 dialog h3 { margin: 0 0 4px; }

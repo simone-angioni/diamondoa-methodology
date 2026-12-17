@@ -2,7 +2,7 @@
 // reviewer's file, and export of the classifications merged with their values.
 
 import {
-  journals, reviewer, reviewerNames, setReviewer, normalizeName,
+  journals, reviewer, reviews, reviewerNames, sharedReviews, sharedStatus, setReviewer, normalizeName,
   exportReviewerFile, parseReviewFile, importEntries, mergedExport,
 } from "./store.js";
 import { isReviewed } from "./review.js";
@@ -13,6 +13,22 @@ export function updateProgress() {
   const n = journals.filter(isReviewed).length;
   const pct = journals.length ? 100 * n / journals.length : 0;
   $("progress").innerHTML = `${n} / ${journals.length} reviewed <span class="bar"><i style="width:${pct}%"></i></span>`;
+  updateSharedInfo();
+}
+
+// Summary of the reviewer files read from reviews/ (details in the tooltip).
+function updateSharedInfo() {
+  const me = (reviewer || "").toLowerCase();
+  const others = Object.entries(sharedReviews).filter(([k]) => k !== me).map(([, w]) => w);
+  const mine = sharedReviews[me];
+  const lines = others.map(w => `${w.name}: ${Object.keys(w.reviews).length} journal(s) (${w.files.join(", ")})`);
+  if (mine) lines.push(`Your own uploaded file (${mine.files.join(", ")}) is not shown as another reviewer's; use Import review to continue it here.`);
+  if (sharedStatus.errors.length) lines.push("", "Could not read:", ...sharedStatus.errors);
+  const el = $("shared-info");
+  el.title = lines.join("\n") || "No reviewer files found in reviews/";
+  el.innerHTML = `Other reviewers: <b>${others.length}</b>`
+    + (sharedStatus.errors.length ? ` <span class="mismatch">⚠</span>` : "")
+    + (mine && !Object.keys(reviews).length ? ` · <span class="mismatch">your uploaded review is not imported here</span>` : "");
 }
 
 // Asks for a reviewer name. With required, the dialog cannot be dismissed.

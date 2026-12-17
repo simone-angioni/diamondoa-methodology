@@ -1,14 +1,14 @@
 // List page: filters, sortable table, one row per journal.
 
 import { CRITERIA, STATES, STATE_CLS, CRIT_LABEL, VERDICT_LABEL, EVIDENCE, JOURNAL_STATUS } from "./config.js";
-import { journals, lastImported } from "./store.js";
-import { origCrit, effCrit, effDiamond, isReviewed, nCompliant, isInaccessible, hasChanges, hasFeedback } from "./review.js";
+import { journals, lastImported, sharedFor } from "./store.js";
+import { origCrit, effCrit, effDiamond, isReviewed, nCompliant, isInaccessible, hasChanges, hasFeedback, reviewCrit, nOthers, reviewersDisagree } from "./review.js";
 import { $, esc, pill, journalHash } from "./utils.js";
 
 // Filter and sort state; kept while moving between pages.
 const state = {
   q: "", diamond: "all", reviewed: "all", changed: "all", access: "ok",
-  nc: "all", ncState: "not-compliant-any", sort: "num", dir: 1,
+  nc: "all", ncState: "not-compliant-any", others: "all", sort: "num", dir: 1,
 };
 
 // Sortable columns. dir: direction on first click (1 ascending, -1 descending).
@@ -23,7 +23,7 @@ const COLUMNS = [
 ];
 
 // Filter <select>s: element id -> state key.
-const SELECTS = { fd: "diamond", fr: "reviewed", fc: "changed", fa: "access", fnc: "nc", fns: "ncState" };
+const SELECTS = { fd: "diamond", fr: "reviewed", fc: "changed", fo: "others", fa: "access", fnc: "nc", fns: "ncState" };
 
 // Journals matching the current filters, in the current sort order.
 // Also used by the journal page for Prev / Next.
@@ -38,6 +38,9 @@ export function filtered() {
         : state.reviewed !== "all" && String(isReviewed(j)) !== state.reviewed) return false;
     if (state.changed === "changed" && !hasChanges(j)) return false;
     if (state.changed === "feedback" && !hasFeedback(j)) return false;
+    if (state.others === "some" && !nOthers(j)) return false;
+    if (state.others === "none" && nOthers(j)) return false;
+    if (state.others === "disagree" && !reviewersDisagree(j)) return false;
     if (state.access === "ok" && isInaccessible(j)) return false;
     if (state.access === "blocked" && !isInaccessible(j)) return false;
     if (state.nc !== "all") {
@@ -75,6 +78,10 @@ export function renderList() {
       </select>
       <select id="fc">
         <option value="all">All</option><option value="changed">Values changed</option><option value="feedback">With feedback</option>
+      </select>
+      <select id="fo">
+        <option value="all">Any other reviews</option><option value="some">Reviewed by others</option>
+        <option value="none">Not reviewed by others</option><option value="disagree">Reviewers disagree</option>
       </select>
       <select id="fa">
         <option value="ok">Accessible sites only</option><option value="blocked">Not accessible only</option><option value="all">All sites</option>
@@ -130,11 +137,22 @@ function renderRows() {
   tb.querySelectorAll("tr.row").forEach(tr => tr.onclick = () => { location.hash = journalHash(tr.dataset.id); });
 }
 
+// "N others" (names in the tooltip), plus "Disagreement" when reviewers' values differ.
+function othersTag(j) {
+  const others = sharedFor(j._id);
+  if (!others.length) return "";
+  const names = others.map(o => o.name).join(", ");
+  return `<span title="Also reviewed by ${esc(names)}">${pill("g o", `${others.length} other${others.length > 1 ? "s" : ""}`)}</span>`
+    + (reviewersDisagree(j) ? " " + pill("n", "Disagreement") : "");
+}
+
 function rowHTML(j) {
   const dots = CRITERIA.map(c => {
     const v = effCrit(j, c), o = origCrit(j, c), changed = v !== o;
     const basis = j.Criterias?.[c]?.evidence_basis;
-    const tip = `${c}: ${CRIT_LABEL[v] || v}${changed ? ` (changed from ${CRIT_LABEL[o] || o})` : ""} · ${EVIDENCE[basis]?.[0] || basis || ""}`;
+    const others = sharedFor(j._id).map(({ name, review }) => `${name}: ${CRIT_LABEL[reviewCrit(j, review, c)]}`);
+    const tip = `${c}: ${CRIT_LABEL[v] || v}${changed ? ` (changed from ${CRIT_LABEL[o] || o})` : ""} · ${EVIDENCE[basis]?.[0] || basis || ""}`
+      + (others.length ? `\nOther reviewers: ${others.join(", ")}` : "");
     return `<span class="dot ${STATE_CLS[v] || ""} ${changed ? "changed" : ""}" title="${esc(tip)}"></span>`;
   }).join("");
   const d = effDiamond(j);
@@ -143,6 +161,7 @@ function rowHTML(j) {
     lastImported.has(j._id) ? pill("g o", "Imported") : "",
     hasChanges(j) ? pill("w", "Changed") : "",
     hasFeedback(j) ? pill("g", "Feedback") : "",
+    othersTag(j),
     JOURNAL_STATUS[j.journal_status] ? pill("g o", JOURNAL_STATUS[j.journal_status]) : "",
   ].join(" ");
   return `<tr class="row" data-id="${esc(j._id)}">

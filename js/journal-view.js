@@ -2,8 +2,8 @@
 // criterion and the verdict, add feedback, and save.
 
 import { CRITERIA, STATES, STATE_CLS, CRIT_LABEL, VERDICT_LABEL, EVIDENCE } from "./config.js";
-import { journals, reviews, reviewer, saveReview } from "./store.js";
-import { origCrit, effCrit, effDiamond, expectedVerdicts } from "./review.js";
+import { journals, reviews, reviewer, saveReview, sharedFor } from "./store.js";
+import { origCrit, effCrit, effDiamond, expectedVerdicts, reviewCrit, reviewDiamond } from "./review.js";
 import { filtered } from "./list-view.js";
 import { updateProgress } from "./header.js";
 import { $, esc, linkify, pill, journalHash } from "./utils.js";
@@ -66,6 +66,34 @@ export function renderJournal(id) {
   };
 }
 
+// Who else has uploaded a review of this journal.
+function othersLine(j) {
+  const others = sharedFor(j._id);
+  if (!others.length) return "";
+  return `<div class="meta"><span>Other reviewers: ${others.map(({ name, review: o }) =>
+    `<b>${esc(name)}</b> ${o.reviewed ? pill("y", "reviewed") : pill("g", "in progress")}${
+      o.updated_at ? ` <span class="muted">${esc(o.updated_at.slice(0, 10))}</span>` : ""}`).join(" · ")}</span></div>`;
+}
+
+// Other reviewers' value and feedback for one criterion (crit) or for the verdict (crit = null).
+// `mine` is the value currently selected on this page, to highlight disagreements.
+function othersHTML(j, crit, mine) {
+  const others = sharedFor(j._id);
+  if (!others.length) return "";
+  const labels = crit ? CRIT_LABEL : VERDICT_LABEL;
+  const orig = crit ? origCrit(j, crit) : j.Diamond;
+  return `<div class="others"><span class="label">Other reviewers</span><ul>${others.map(({ name, review: o }) => {
+    const v = crit ? reviewCrit(j, o, crit) : reviewDiamond(j, o);
+    const fb = crit ? o.criteria?.[crit]?.feedback : o.diamond_feedback;
+    return `<li class="${v !== mine ? "differs" : ""}">
+      <b>${esc(name)}</b> ${pill(STATE_CLS[v] || "g", labels[v] || esc(v))}
+      ${v === orig ? `<span class="muted">kept the classifier's value</span>` : `<span class="muted">changed from ${labels[orig] || esc(orig)}</span>`}
+      ${v !== mine ? `<span class="differs-tag">differs from yours</span>` : ""}
+      ${fb ? `<div class="ofb">${esc(fb)}</div>` : ""}
+    </li>`;
+  }).join("")}</ul></div>`;
+}
+
 function headerHTML(j, r) {
   const assessed = j["assessed-url"];
   const status = j.journal_status || "unknown";
@@ -87,6 +115,7 @@ function headerHTML(j, r) {
         <span>Source: ${esc(j._file)}</span>
         ${r.updated_at ? `<span>Last saved by ${esc(reviewer)} ${esc(r.updated_at.replace("T", " "))}</span>` : ""}
       </div>
+      ${othersLine(j)}
       ${j["status-note"] ? `<div class="status-note"><b>Status note:</b> ${esc(j["status-note"])}</div>` : ""}
       ${warnings.length ? `<div class="warnings"><b>Site warnings (${warnings.length})</b>
         <ul>${warnings.map(w => `<li>${esc(w)}</li>`).join("")}</ul></div>` : ""}
@@ -121,6 +150,7 @@ function renderCrits() {
         <summary>Pages checked (${pages.length})</summary>
         <ol>${pages.map(p => `<li class="${p === o.URL ? "main" : ""}">${linkify(p)}</li>`).join("")}</ol>
       </details>
+      ${othersHTML(j, c, d.result)}
       <span class="label">Your feedback</span>
       <textarea data-fb="${esc(c)}" placeholder="Notes on this criterion…">${esc(d.feedback)}</textarea>
     </div>`;
@@ -163,6 +193,7 @@ function renderVerdict() {
     <div class="hint">Criteria: ${counts}.
       ${expected.includes(draft.diamond) ? "" : `<b class="mismatch">The verdict does not match the criteria.</b>
         <button class="btn small" id="sync">Set to ${VERDICT_LABEL[expected[0]]}</button>`}</div>
+    ${othersHTML(j, null, draft.diamond)}
     <span class="label">Your feedback on the verdict</span>
     <textarea id="dfb" placeholder="General notes on this journal…">${esc(draft.diamond_feedback)}</textarea>`;
   const setVerdict = v => { draft.diamond = v; markDirty(); renderVerdict(); };

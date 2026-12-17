@@ -1,0 +1,41 @@
+# Keeps reviews/manifest.json in step with the reviewer files in reviews/.
+# A static site cannot list a folder, so the app reads this manifest to find
+# the files. Reviewers only upload their export; this workflow does the rest.
+name: Update reviews manifest
+
+on:
+  push:
+    paths:
+      - "reviews/**.json"
+      - "!reviews/manifest.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: reviews-manifest
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write reviews/manifest.json
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          d = pathlib.Path("reviews")
+          files = sorted(p.name for p in d.glob("*.json") if p.name != "manifest.json")
+          (d / "manifest.json").write_text(json.dumps({"files": files}, indent=2) + "\n")
+          print("\n".join(files))
+          PY
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- reviews/manifest.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add reviews/manifest.json
+          git commit -m "Update reviews manifest"
+          git push
