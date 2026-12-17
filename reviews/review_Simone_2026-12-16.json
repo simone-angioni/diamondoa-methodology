@@ -1,0 +1,441 @@
+{
+  "format": "diamond-review",
+  "version": 1,
+  "reviewer": "Simone",
+  "exported_at": "2026-12-16T14:25:00",
+  "data_files": [
+    "evaluation_files_claude_20261215.json"
+  ],
+  "reviews": {
+    "evaluation_files_claude_20261215__41": {
+      "position": 42,
+      "journame": "University of Bologna Law Review",
+      "ISSN": null,
+      "EISSN": "2531-6133",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:14:06",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": "We should remove the constraint for this criteria."
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__40": {
+      "position": 41,
+      "journame": "Comptes Rendus. Mécanique",
+      "ISSN": "1631-0721",
+      "EISSN": "1873-7234",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:10:10",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "The website should consider valid the information on the footer for this principle. "
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Even if the article contains no license statement, it doesn't mean it haven't one."
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Not-compliant",
+          "result": null,
+          "feedback": "That's a restriction for me."
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Not-compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__42": {
+      "position": 43,
+      "journame": "Tijdschrift voor Lerarenopleiders",
+      "ISSN": null,
+      "EISSN": null,
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:15:19",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "We should remove the constraint for some criterias"
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "At the moment of the analysis, the journal is open access. For me it is compliant"
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": "Compliant",
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__43": {
+      "position": 44,
+      "journame": "Boletín de la Sociedad Española de Historiografía Lingüística",
+      "ISSN": "1695-2030",
+      "EISSN": "2386-5830",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:17:42",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__44": {
+      "position": 45,
+      "journame": "Radovi Instituta za povijest umjetnosti",
+      "ISSN": "0350-3437",
+      "EISSN": "1845-4534",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:19:08",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": "Ambiguous",
+          "feedback": "There are costs. "
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": "Ambiguous",
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__45": {
+      "position": 46,
+      "journame": "Verbum Vitae",
+      "ISSN": "1644-8561",
+      "EISSN": "2451-280X",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:23:01",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__46": {
+      "position": 47,
+      "journame": "Mining Science",
+      "ISSN": "1643-1049",
+      "EISSN": "2353-5423",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:23:09",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Not-compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Not-compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__47": {
+      "position": 48,
+      "journame": "Fizikalna i rehabilitacijska medicina",
+      "ISSN": "1846-1867",
+      "EISSN": "1848-171X",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:24:13",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Ambiguous",
+          "result": null,
+          "feedback": "This should be ambiguous or non-compliant. It should be clearly stated that there are no apc/fee."
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__48": {
+      "position": 49,
+      "journame": "Croatian Veterinary Journal",
+      "ISSN": null,
+      "EISSN": "3102-3045",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:24:51",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Ambiguous",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__49": {
+      "position": 50,
+      "journame": "Revista Española de Educación Comparada",
+      "ISSN": "1137-8654",
+      "EISSN": "2174-5382",
+      "reviewed": false,
+      "updated_at": "2026-12-16T14:24:57",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    }
+  }
+}

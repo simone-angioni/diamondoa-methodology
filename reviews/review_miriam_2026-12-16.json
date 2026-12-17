@@ -1,0 +1,441 @@
+{
+  "format": "diamond-review",
+  "version": 1,
+  "reviewer": "miriam",
+  "exported_at": "2026-12-16T13:58:45",
+  "data_files": [
+    "evaluation_files_claude_20261215.json"
+  ],
+  "reviews": {
+    "evaluation_files_claude_20261215__20": {
+      "position": 21,
+      "journame": "Filosofický časopis",
+      "ISSN": "0015-1831",
+      "EISSN": "2570-9232",
+      "reviewed": true,
+      "updated_at": "2026-12-16T10:45:15",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Not-accessible",
+          "result": "Compliant",
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Not-accessible",
+      "diamond": "Compliant",
+      "diamond_feedback": "The licence of the journal is enough to state it is compliant with the diamond guidelines"
+    },
+    "evaluation_files_claude_20261215__21": {
+      "position": 22,
+      "journame": "América Latina Hoy",
+      "ISSN": "1130-2887",
+      "EISSN": "2340-4396",
+      "reviewed": true,
+      "updated_at": "2026-12-16T10:47:33",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "correctly classified"
+    },
+    "evaluation_files_claude_20261215__22": {
+      "position": 23,
+      "journame": "OBOE – On Biennials and Other Exhibitions",
+      "ISSN": "2724-086X",
+      "EISSN": null,
+      "reviewed": true,
+      "updated_at": "2026-12-16T10:55:24",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "The string is clearly an ISSN, so I had a look at the ISSN site to verify the ISSN is valid and it is in line with the information reported in the journal web site.\nThe ISSN exist, the information is compliant (the title of the journal in ISSN is OBOE. The title reported here is the ISSN alternative title. "
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Again, checked the ISSN web sites. it reports Issuing body: Istituto universitario di architettura di VeneziaIUAV and no other information. I assume it is compliant"
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": "Compliant",
+      "diamond_feedback": "Needed to access external source of information to verify the compliance to the two not verified constraints"
+    },
+    "evaluation_files_claude_20261215__23": {
+      "position": 24,
+      "journame": "Synthesis philosophica",
+      "ISSN": "0352-7875",
+      "EISSN": "1848-2317",
+      "reviewed": true,
+      "updated_at": "2026-12-16T13:32:26",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "all good"
+    },
+    "evaluation_files_claude_20261215__24": {
+      "position": 25,
+      "journame": "Z Teorii i Praktyki Dydaktycznej Języka Polskiego",
+      "ISSN": "0208-5011",
+      "EISSN": "2353-9577",
+      "reviewed": true,
+      "updated_at": "2026-12-16T13:33:44",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "all good"
+    },
+    "evaluation_files_claude_20261215__25": {
+      "position": 26,
+      "journame": "International Journal of Production Management and Engineering",
+      "ISSN": null,
+      "EISSN": null,
+      "reviewed": true,
+      "updated_at": "2026-12-16T13:36:28",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Not-accessible",
+      "diamond": null,
+      "diamond_feedback": "Not accessible at the time of downloading. It is accessible at the time of checking. For future tries with the LLM this journal is diamond. ISSN in the footer"
+    },
+    "evaluation_files_claude_20261215__26": {
+      "position": 27,
+      "journame": "Horyzonty Polityki",
+      "ISSN": "2082-5897",
+      "EISSN": "2353-950X",
+      "reviewed": true,
+      "updated_at": "2026-12-16T13:38:14",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "all good"
+    },
+    "evaluation_files_claude_20261215__27": {
+      "position": 28,
+      "journame": "Journal on Ethnopolitics and Minority Issues in Europe",
+      "ISSN": null,
+      "EISSN": "1617-5247",
+      "reviewed": true,
+      "updated_at": "2026-12-16T13:39:28",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "all good"
+    },
+    "evaluation_files_claude_20261215__28": {
+      "position": 29,
+      "journame": "NEMESIS",
+      "ISSN": "2593-3604",
+      "EISSN": "2593-3612",
+      "reviewed": true,
+      "updated_at": "2026-12-16T13:44:11",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "all good"
+    },
+    "evaluation_files_claude_20261215__29": {
+      "position": 30,
+      "journame": "Central European Journal of Sport Sciences and Medicine",
+      "ISSN": "2300-9705",
+      "EISSN": "2353-2807",
+      "reviewed": false,
+      "updated_at": "2026-12-16T13:47:13",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": "all good"
+    }
+  }
+}

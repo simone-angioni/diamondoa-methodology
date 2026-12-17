@@ -1,0 +1,269 @@
+{
+  "format": "diamond-review",
+  "version": 1,
+  "reviewer": "Giorgia",
+  "exported_at": "2026-12-16T16:35:35",
+  "data_files": [
+    "evaluation_files_claude_20261215.json"
+  ],
+  "reviews": {
+    "evaluation_files_claude_20261215__0": {
+      "position": 1,
+      "journame": "Groma. Documenting Archaeology",
+      "ISSN": "2531-6672",
+      "EISSN": null,
+      "reviewed": true,
+      "updated_at": "2026-12-16T15:46:44",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "The LLM points out that the ISSN is present only in the footer, but it also appears in the header"
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Ambiguous",
+          "result": null,
+          "feedback": "The journal explicitly states that it is published by Archeopress, a for-profit publisher, yet in its \"About\" section it simultaneously declares: \"Groma is therefore a Diamond Open Access journal.\""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__1": {
+      "position": 2,
+      "journame": "Publications Mathématiques de Besançon",
+      "ISSN": "2804-8504",
+      "EISSN": "2592-6616",
+      "reviewed": true,
+      "updated_at": "2026-12-16T16:01:53",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "the journal ensures free online access for readers and zero publication fees for authors thanks to institutional funding "
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__2": {
+      "position": 3,
+      "journame": "Tendencias Sociales. Revista de Sociología",
+      "ISSN": null,
+      "EISSN": "2603-8366",
+      "reviewed": true,
+      "updated_at": "2026-12-16T16:02:43",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__4": {
+      "position": 5,
+      "journame": "Przestrzenie Teorii",
+      "ISSN": "1644-6763",
+      "EISSN": "2450-5765",
+      "reviewed": true,
+      "updated_at": "2026-12-16T16:08:41",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Content published prior to 2015 under an \"all rights reserved\" copyright regime should not be taken as a reference for determining current access terms for the journal"
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__6": {
+      "position": 7,
+      "journame": "Cuadernos para la Investigación de la Literatura Hispánica",
+      "ISSN": "0210-0061",
+      "EISSN": "2660-647X",
+      "reviewed": true,
+      "updated_at": "2026-12-16T16:33:37",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "The journal does not deny access to all its content, but only to a specific section—which is not subject to blind peer review—dedicated to the institution and its members"
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__9": {
+      "position": 10,
+      "journame": "Connexe : les espaces postcommunistes en question(s)",
+      "ISSN": null,
+      "EISSN": "2673-2750",
+      "reviewed": true,
+      "updated_at": "2026-12-16T16:34:26",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    }
+  }
+}

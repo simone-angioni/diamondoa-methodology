@@ -113,20 +113,23 @@ export function exportReviewerFile() {
   const byId = Object.fromEntries(journals.map(j => [j._id, j]));
   const out = {};
   for (const [id, r] of Object.entries(reviews)) {
+    // Reviews of journals no longer in the data (e.g. an earlier data file) stay
+    // in the browser but are not exported.
     const j = byId[id];
+    if (!j) continue;
     out[id] = {
-      position: j ? j._idx + 1 : null,
-      journame: j?.journame ?? r.journame,
-      ISSN: j?.ISSN ?? null,
-      EISSN: j?.EISSN ?? null,
+      position: j._idx + 1,
+      journame: j.journame,
+      ISSN: j.ISSN ?? null,
+      EISSN: j.EISSN ?? null,
       reviewed: !!r.reviewed,
       updated_at: r.updated_at ?? null,
       criteria: Object.fromEntries(CRITERIA.map(c => [c, {
-        classifier: j?.Criterias?.[c]?.result ?? null,
+        classifier: j.Criterias?.[c]?.result ?? null,
         result: r.criteria?.[c]?.result ?? null,
         feedback: r.criteria?.[c]?.feedback ?? "",
       }])),
-      diamond_classifier: j?.Diamond ?? null,
+      diamond_classifier: j.Diamond ?? null,
       diamond: typeof r.diamond === "string" ? r.diamond : null,
       diamond_feedback: r.diamond_feedback ?? "",
     };

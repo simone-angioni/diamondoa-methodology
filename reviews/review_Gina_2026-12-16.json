@@ -1,0 +1,355 @@
+{
+  "format": "diamond-review",
+  "version": 1,
+  "reviewer": "Gina",
+  "exported_at": "2026-12-16T18:41:16",
+  "data_files": [
+    "evaluation_files_claude_20261215.json"
+  ],
+  "reviews": {
+    "evaluation_files_claude_20261215__11": {
+      "position": 12,
+      "journame": "Pensamiento. Revista de Investigación e Información Filosófica",
+      "ISSN": "0031-4749",
+      "EISSN": "2386-5822",
+      "reviewed": true,
+      "updated_at": "2026-12-16T17:21:32",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": "The LLM flagged conflicting CC BY-NC-ND notices (3.0 vs 4.0). Some PDFs show “© PENSAMIENTO” without a license notice. I’m keeping the Diamond classification because the journal declares a CC license. But under DOAS § 3.2, both (NC and ND) versions fail the unrestricted-reuse requirement."
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__13": {
+      "position": 14,
+      "journame": "Podstawy Edukacji",
+      "ISSN": "2081-2264",
+      "EISSN": "2658-2848",
+      "reviewed": true,
+      "updated_at": "2026-12-16T17:31:07",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": "all compliant - The LLM found the PID on the pages it checked, bit is still writes 'the footer was not used as evidence'"
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": "I’m keeping it compliant because all three articles checked are freely downloadable and explicitly licensed CC BY 4.0, despite the conflicting OA policy wording"
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__14": {
+      "position": 15,
+      "journame": "De Musica",
+      "ISSN": null,
+      "EISSN": null,
+      "reviewed": true,
+      "updated_at": "2026-12-16T17:31:27",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Not-accessible",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__15": {
+      "position": 16,
+      "journame": "KSIO: Humanities journal for postgraduates and early career researchers",
+      "ISSN": null,
+      "EISSN": "2620-2719",
+      "reviewed": true,
+      "updated_at": "2026-12-16T18:24:47",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Although the DOAS criterion calls for article-level licensing information, I’m marking it compliant because I consider the journal-wide licence to apply where the article itself gives no licence"
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Changed to compliant. The journal targets early-career researchers and states no affiliation restrictions on submissions"
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": "Compliant",
+      "diamond_feedback": "I changed two criteria from Ambiguous to Compliant, so the journal is now rated Diamond"
+    },
+    "evaluation_files_claude_20261215__16": {
+      "position": 17,
+      "journame": "Anales de Geografía de la Universidad Complutense",
+      "ISSN": "0211-9803",
+      "EISSN": "1988-2378",
+      "reviewed": true,
+      "updated_at": "2026-12-16T18:36:01",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": "Kept compliant. The submissions page mentions copyright transfer, but CC BY 4.0 is explicitly stated at the article level"
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": "Published authors from other institutions confirm that the journal accepts external submissions, even though its policy does not say so explicitly"
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__17": {
+      "position": 18,
+      "journame": "Les/Wood",
+      "ISSN": "0024-1067",
+      "EISSN": "2590-9932",
+      "reviewed": true,
+      "updated_at": "2026-12-16T18:38:22",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__18": {
+      "position": 19,
+      "journame": "Prilozi Instituta za arheologiju u Zagrebu",
+      "ISSN": "1330-0644",
+      "EISSN": "1848-6371",
+      "reviewed": true,
+      "updated_at": "2026-12-16T18:39:13",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__19": {
+      "position": 20,
+      "journame": "Journal of Applied Research in Technology & Engineering",
+      "ISSN": null,
+      "EISSN": null,
+      "reviewed": false,
+      "updated_at": "2026-12-16T18:40:17",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Not-accessible",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Not-accessible",
+      "diamond": null,
+      "diamond_feedback": ""
+    }
+  }
+}

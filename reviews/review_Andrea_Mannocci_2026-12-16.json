@@ -1,0 +1,312 @@
+{
+  "format": "diamond-review",
+  "version": 1,
+  "reviewer": "Andrea Mannocci",
+  "exported_at": "2026-12-16T14:15:57",
+  "data_files": [
+    "evaluation_files_claude_20261215.json"
+  ],
+  "reviews": {
+    "evaluation_files_claude_20261215__31": {
+      "position": 32,
+      "journame": "Una Κοινῇ",
+      "ISSN": null,
+      "EISSN": "2724-4261",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:11:14",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Not-compliant",
+          "result": "Ambiguous",
+          "feedback": "Class \"Agreement with commercial publisher\"\nThe publisher is an LLC. If there are explicit agreements between the community and the publisher, then I would be ok with it."
+        }
+      },
+      "diamond_classifier": "Not-compliant",
+      "diamond": "Ambiguous",
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__32": {
+      "position": 33,
+      "journame": "International Journal of Disability and Social Justice",
+      "ISSN": "2732-4036",
+      "EISSN": "2732-4044",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:14:05",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Class \"License mismatch info\"\nThe website reports different open licences, but in the end it appears ok to me."
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Not-compliant",
+          "result": "Ambiguous",
+          "feedback": "Class \"Agreement with commercial publisher\"\nLTD ownership decoupled from the publisher (Pluto). Is the LTD really open for the community? If there are explicit agreements, then I would be ok with in."
+        }
+      },
+      "diamond_classifier": "Not-compliant",
+      "diamond": "Ambiguous",
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__33": {
+      "position": 34,
+      "journame": "European Journal of Islamic Finance",
+      "ISSN": null,
+      "EISSN": "2421-2172",
+      "reviewed": true,
+      "updated_at": "2026-12-16T12:02:31",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Ambiguous",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__35": {
+      "position": 36,
+      "journame": "Freedom, Security & Justice: European Legal Studies",
+      "ISSN": null,
+      "EISSN": "2532-2079",
+      "reviewed": true,
+      "updated_at": "2026-12-16T14:15:09",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Article level does not report licence, but it looks fine to me."
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Ambiguous",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__36": {
+      "position": 37,
+      "journame": "Analele Stiintifice ale Universitatii Ovidius Constanta: Seria Matematica",
+      "ISSN": "1224-1784",
+      "EISSN": "1844-0835",
+      "reviewed": true,
+      "updated_at": "2026-12-16T12:07:09",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__37": {
+      "position": 38,
+      "journame": "ESP Today",
+      "ISSN": null,
+      "EISSN": "2334-9050",
+      "reviewed": true,
+      "updated_at": "2026-12-16T12:08:17",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Compliant",
+      "diamond": null,
+      "diamond_feedback": ""
+    },
+    "evaluation_files_claude_20261215__38": {
+      "position": 39,
+      "journame": "Physiotherapia Croatica",
+      "ISSN": "1846-9043",
+      "EISSN": "2584-3680",
+      "reviewed": false,
+      "updated_at": "2026-12-16T14:15:54",
+      "criteria": {
+        "Persistent identification": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Scholarly journal": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open Access with open licences": {
+          "classifier": "Ambiguous",
+          "result": "Compliant",
+          "feedback": "Article level does not report licence, but it looks fine to me."
+        },
+        "No fees": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Open to all authors": {
+          "classifier": "Compliant",
+          "result": null,
+          "feedback": ""
+        },
+        "Community-owned": {
+          "classifier": "Ambiguous",
+          "result": null,
+          "feedback": ""
+        }
+      },
+      "diamond_classifier": "Ambiguous",
+      "diamond": null,
+      "diamond_feedback": ""
+    }
+  }
+}

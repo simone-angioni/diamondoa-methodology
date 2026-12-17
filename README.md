@@ -89,7 +89,7 @@ To collect reviews in the repository, upload the exported files to `reviews/`
 ```
 
 `result` / `diamond` are `null` when the reviewer kept the classifier's value. Only journals
-the reviewer saved are included. `position`, the identifiers and the `classifier` values are
+the reviewer saved that are in the loaded data are included; reviews of journals from an earlier data file stay in the browser but are left out. `position`, the identifiers and the `classifier` values are
 there to make the file readable on its own; on import only `result`, `feedback`, `diamond`,
 `diamond_feedback`, `reviewed` and `updated_at` are read, and `journame` is used to check
 that the journal is still at the same position in the data.
