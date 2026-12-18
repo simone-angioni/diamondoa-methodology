@@ -1,0 +1,43 @@
+# Publishes webapp/ on GitHub Pages at every push to main.
+# Before publishing it writes webapp/reviews/manifest.json, the list of reviewer
+# files the app reads (a static site cannot list a folder), so reviewers only
+# have to upload their export to webapp/reviews/.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write webapp/reviews/manifest.json
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          d = pathlib.Path("webapp/reviews")
+          files = sorted(p.name for p in d.glob("*.json") if p.name != "manifest.json")
+          (d / "manifest.json").write_text(json.dumps({"files": files}, indent=2) + "\n")
+          print("\n".join(files))
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: webapp
+      - id: deployment
+        uses: actions/deploy-pages@v4
