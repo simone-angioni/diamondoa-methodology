@@ -8,10 +8,7 @@ then checked by human reviewers in the [review app](../webapp/).
 - [`v1.md`](v1.md): the prompt (role, definition of the six principles, navigation checklist,
   rules for evidence, output format).
 
-## Run of 2026-12-15 (`evaluation_files_claude_20261215.json`)
-
-The values below come from the run script (`run.sh` / `una_rivista.sh`) and from the local
-Claude Code transcripts of the run.
+## Run
 
 | Setting | Value |
 |---|---|
