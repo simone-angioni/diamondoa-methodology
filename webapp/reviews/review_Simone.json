@@ -4,10 +4,10 @@
   "reviewer": "Simone",
   "exported_at": "2026-12-16T14:25:00",
   "data_files": [
-    "evaluation_files_claude_20261215.json"
+    "evaluation_files_claude.json"
   ],
   "reviews": {
-    "evaluation_files_claude_20261215__41": {
+    "evaluation_files_claude__41": {
       "position": 42,
       "journame": "University of Bologna Law Review",
       "ISSN": null,
@@ -50,7 +50,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__40": {
+    "evaluation_files_claude__40": {
       "position": 41,
       "journame": "Comptes Rendus. Mécanique",
       "ISSN": "1631-0721",
@@ -93,7 +93,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__42": {
+    "evaluation_files_claude__42": {
       "position": 43,
       "journame": "Tijdschrift voor Lerarenopleiders",
       "ISSN": null,
@@ -136,7 +136,7 @@
       "diamond": "Compliant",
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__43": {
+    "evaluation_files_claude__43": {
       "position": 44,
       "journame": "Boletín de la Sociedad Española de Historiografía Lingüística",
       "ISSN": "1695-2030",
@@ -179,7 +179,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__44": {
+    "evaluation_files_claude__44": {
       "position": 45,
       "journame": "Radovi Instituta za povijest umjetnosti",
       "ISSN": "0350-3437",
@@ -222,7 +222,7 @@
       "diamond": "Ambiguous",
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__45": {
+    "evaluation_files_claude__45": {
       "position": 46,
       "journame": "Verbum Vitae",
       "ISSN": "1644-8561",
@@ -265,7 +265,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__46": {
+    "evaluation_files_claude__46": {
       "position": 47,
       "journame": "Mining Science",
       "ISSN": "1643-1049",
@@ -308,7 +308,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__47": {
+    "evaluation_files_claude__47": {
       "position": 48,
       "journame": "Fizikalna i rehabilitacijska medicina",
       "ISSN": "1846-1867",
@@ -351,7 +351,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__48": {
+    "evaluation_files_claude__48": {
       "position": 49,
       "journame": "Croatian Veterinary Journal",
       "ISSN": null,
@@ -394,7 +394,7 @@
       "diamond": null,
       "diamond_feedback": ""
     },
-    "evaluation_files_claude_20261215__49": {
+    "evaluation_files_claude__49": {
       "position": 50,
       "journame": "Revista Española de Educación Comparada",
       "ISSN": "1137-8654",
